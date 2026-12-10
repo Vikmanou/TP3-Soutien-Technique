@@ -12,7 +12,6 @@ Documentation de l'outil d'assistance à distance **Ammyy Admin**, résolution d
 
 - [Guide du client – Ammyy Admin](../../wiki/Ammyy-Guide-Client)
 - [Guide du technicien – Ammyy Admin](../../wiki/Ammyy-Guide-Technicien)
-- [FAQ et dépannage – Ammyy Admin](../../wiki/Ammyy-FAQ-Depannage)
 - [Résolution : Pas d'accès Internet – DNS incorrect](../../wiki/Solution-DNS-Pas-Internet)
 
 ## Billets
